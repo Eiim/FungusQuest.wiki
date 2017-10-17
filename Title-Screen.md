@@ -1,0 +1,1 @@
+This is practically the only thing in the game right now. It displays the text "Fungus Quest" on the screen in ASCII art. Hitting any character and then enter moves to the next screen.
