@@ -1,4 +1,4 @@
 # WIP Projects
 
--Loading vars from files
--Create an actual story idea
+- Loading vars from files
+- Create an actual story idea
