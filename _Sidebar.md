@@ -1,3 +1,3 @@
-FUNGUS
-FEEL THE FUNGUS
-LIGHTNING AND THE FUNGUS
+#WIP Projects
+-Loading vars from files
+-Create an actual story idea
