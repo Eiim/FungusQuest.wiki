@@ -1,0 +1,3 @@
+Fungus Quest is a...
+
+Well, it's not really much yet. Contribute to this GitHub to help make it into something great!
